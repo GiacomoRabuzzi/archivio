@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<title>Archivio di famiglia Rabuzzi Griffini</title>
+<meta name="claude:search" content="Archivio genealogico della famiglia Rabuzzi Griffini, da leggere e sfogliare. Contiene un albero a ventaglio con zoom, un albero navigabile da aprire ramo per ramo, la galleria degli atti originali con trascrizione, una cronologia, una mappa dei luoghi e un racconto con note. Aspetto da carta avorio, caratteri con grazie e quattro colori tenui per i rami della famiglia. Family tree, genealogy archive.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<h1 class="sr">Archivio di famiglia Rabuzzi Griffini</h1>
+
+<main>
+  <section id="v-albero" class="view full" aria-label="Albero">
+    <svg id="fan" role="group" aria-label="Albero a ventaglio degli antenati"></svg>
+  </section>
+  <section id="v-navigabile" class="view full" aria-label="Albero navigabile" hidden>
+    <div id="tela" role="group" aria-label="Albero navigabile della famiglia"></div>
+  </section>
+  <section id="v-famiglia" class="view" aria-label="Famiglia" hidden></section>
+  <section id="v-documenti" class="view" aria-label="Documenti" hidden></section>
+  <section id="v-cronologia" class="view" aria-label="Cronologia" hidden></section>
+  <section id="v-luoghi" class="view full" aria-label="Luoghi" hidden>
+    <svg id="map" role="group" aria-label="Mappa dei luoghi di famiglia"></svg>
+  </section>
+  <section id="v-racconto" class="view" aria-label="Racconto" hidden></section>
+</main>
+
+<div id="tl" class="float tl"></div>
+<div class="float tr">
+  <button id="open-search" class="pill"><svg viewBox="0 0 20 20" class="ic"><circle cx="9" cy="9" r="5.5"/><path d="m13 13 4 4"/></svg><span>Cerca</span><kbd>⌘K</kbd></button>
+</div>
+<nav class="float bl pill group" id="nav" aria-label="Viste"></nav>
+<div class="float br">
+  <div class="pill group" id="zoom">
+    <button data-z="out" aria-label="Riduci">−</button>
+    <button data-z="fit" aria-label="Adatta alla finestra"><svg viewBox="0 0 20 20" class="ic"><path d="M4 12.5a6 6 0 0 1 12 0zM10 6.5v6"/></svg></button>
+    <button data-z="in" aria-label="Ingrandisci">+</button>
+  </div>
+  <button class="pill sq" id="fs" aria-label="Schermo intero"><svg viewBox="0 0 20 20" class="ic"><path d="M4 8V4h4M12 4h4v4M16 12v4h-4M8 16H4v-4"/></svg></button>
+</div>
+
+<aside id="panel" class="panel" hidden aria-label="Scheda"></aside>
+<dialog id="viewer" aria-label="Documento"></dialog>
+<dialog id="search" aria-label="Cerca nell’archivio">
+  <input id="q" type="search" placeholder="Una persona, un atto, un luogo" aria-label="Cerca" autocomplete="off">
+  <div id="hits"></div>
+</dialog>
+<p id="load" role="status">Apro l’archivio…</p>
+
+<script src="base.js"></script>
+<script src="famiglia.js"></script>
+<script src="schede.js"></script>
+<script src="albero.js"></script>
+<script src="navigabile.js"></script>
+<script src="luoghi.js"></script>
+<script src="letture.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
