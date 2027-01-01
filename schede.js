@@ -54,7 +54,7 @@ function schedaPista(x) {
 }
 function schedaRicerca() {
   const cnt = {}; D.persone.filter(p => p.slot > 1).forEach(p => cnt[p.grado] = (cnt[p.grado] || 0) + 1);
-  apri(`<h2>Stato della ricerca</h2><p class="rel">Dopo il sessantacinquesimo giro, gennaio 2027</p>
+  apri(`<h2>Stato della ricerca</h2><p class="rel">Dopo il sessantaseiesimo giro, gennaio 2027</p>
     <div class="nums">${['Provato', 'Probabile', 'Possibile', 'Irrisolto'].map(g => `<div><b>${cnt[g] || 0}</b><span>${{Provato: 'provati', Probabile: 'probabili', Possibile: 'possibili', Irrisolto: 'irrisolti'}[g]}</span></div>`).join('')}</div>
     <p class="why">Ogni grado riguarda il legame con la generazione successiva, non la somma di tutta la linea.</p>
     ${schede(['Piste', 'Caselle aperte', 'Prove', 'Controlli'], [
